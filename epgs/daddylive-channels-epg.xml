@@ -1787204,28 +1787204,6 @@ Will your anchor hold in the coming storm?</desc>
     <display-name>Modern Marvels</display-name>
     <icon src="https://images.pluto.tv/channels/6540ff2d770cf1000866b90a/colorLogoPNG.png" />
   </channel>
-  <programme channel="5812bd9f249444e05d09cc4e" start="20261230215900 +0000" stop="20261230225900 +0000">
-    <title>Rotorua Lakes: New Zealand</title>
-    <live />
-    <episode-num system="original-air-date">20261230215900 +0000</episode-num>
-    <desc>The calm waters, forests and blue skies of New Zealand's Rotorua Lakes.</desc>
-    <icon src="https://images.pluto.tv/series/62944f8190eb42001a003d79/tile_1793229502477.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">62944f8190eb42001a003d79</series-id>
-    <category>Faith &amp; Spirituality</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="5812bd9f249444e05d09cc4e" start="20261230225900 +0000" stop="20261230235900 +0000">
-    <title>Thermal Wonderland: New Zealand</title>
-    <live />
-    <episode-num system="original-air-date">20261230225900 +0000</episode-num>
-    <desc>Free from rabbit holes but still full of magic, Waiotapu Thermal Wonderland has an impressive geothermal landscape.</desc>
-    <icon src="https://images.pluto.tv/series/643e15c9c6f09e001bdc427d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">643e15c9c6f09e001bdc427d</series-id>
-    <category>Faith &amp; Spirituality</category>
-    <category>Series</category>
-  </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261230235900 +0000" stop="20261231005900 +0000">
     <title>Above the Fiji Islands</title>
     <live />
@@ -1787234,8 +1787212,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/6326c9043eb55d0013a7afa5/tile_1795042875766.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">6326c9043eb55d0013a7afa5</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231005900 +0000" stop="20261231015900 +0000">
     <title>A Day in Big Sur 1</title>
@@ -1787245,8 +1787223,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/641aa0a6469e93001b92f579/tile_1760403615081.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">641aa0a6469e93001b92f579</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231015900 +0000" stop="20261231025900 +0000">
     <title>New Zealand Gardens</title>
@@ -1787256,8 +1787234,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/62a6c4711f287c00133a0a4a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">62a6c4711f287c00133a0a4a</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231025900 +0000" stop="20261231035900 +0000">
     <title>Pukaki &amp; Ohau Lake: New Zealand</title>
@@ -1787267,8 +1787245,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/62fdb9579bd9c6001b6462a3/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">62fdb9579bd9c6001b6462a3</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231035900 +0000" stop="20261231045900 +0000">
     <title>Northland Beaches: New Zealand</title>
@@ -1787278,8 +1787256,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/64b735d163158100132102f5/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">64b735d163158100132102f5</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231045900 +0000" stop="20261231055900 +0000">
     <title>A Day on the Napali Coast</title>
@@ -1787289,8 +1787267,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/6325a1c0cad61a00139520bb/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">6325a1c0cad61a00139520bb</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231055900 +0000" stop="20261231065800 +0000">
     <title>The Soothing Sun</title>
@@ -1787300,8 +1787278,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/62e5e22f1f73f60013694608/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">62e5e22f1f73f60013694608</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231065800 +0000" stop="20261231080000 +0000">
     <title>Rainbow Reef Relaxation 2</title>
@@ -1787311,8 +1787289,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/62d64166997d5700138e20f1/tile_1795442518809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">62d64166997d5700138e20f1</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231080000 +0000" stop="20261231085700 +0000">
     <title>Soothing Stream: Quebec</title>
@@ -1787322,8 +1787300,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/68accf271210c6c919d5e000/tile_1785934813620.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">68accf271210c6c919d5e000</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231085700 +0000" stop="20261231095900 +0000">
     <title>Whispers of the Seasons</title>
@@ -1787333,8 +1787311,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/6a8f29c5e530723cdab07c1b/tile_1795518079564.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">6a8f29c5e530723cdab07c1b</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231095900 +0000" stop="20261231105900 +0000">
     <title>Tropical beaches: Indonesia</title>
@@ -1787344,8 +1787322,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/629068ff9366e5001aedb74c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">629068ff9366e5001aedb74c</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231105900 +0000" stop="20261231115900 +0000">
     <title>Turtle Paradise</title>
@@ -1787355,8 +1787333,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/632941dbb2e7560013267c95/tile_1795183357855.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">632941dbb2e7560013267c95</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231115900 +0000" stop="20261231125900 +0000">
     <title>Waterfalls of the World</title>
@@ -1787366,8 +1787344,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/641bd5edc6f09e001b5093c3/tile_1761334779849.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">641bd5edc6f09e001b5093c3</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231125900 +0000" stop="20261231140000 +0000">
     <title>North Island's Waterfalls: New Zealand</title>
@@ -1787377,8 +1787355,8 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/643caf80dd38b4001a4c1fa5/tile_1787317224539.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">643caf80dd38b4001a4c1fa5</series-id>
-    <category>Faith &amp; Spirituality</category>
     <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5812bd9f249444e05d09cc4e" start="20261231140000 +0000" stop="20261231160000 +0000">
     <title>The World's Best Beaches</title>
@@ -1787388,44 +1787366,19 @@ Will your anchor hold in the coming storm?</desc>
     <icon src="https://images.pluto.tv/series/6a6b590bf672c3d2dfa0677f/tile_1793138478515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
     <series-id system="pluto">6a6b590bf672c3d2dfa0677f</series-id>
+    <category>Series</category>
     <category>Faith &amp; Spirituality</category>
-    <category>Series</category>
   </programme>
-  <programme channel="5a4d35dfa5c02e717a234f86" start="20261230214300 +0000" stop="20261230225800 +0000">
-    <title>America and Lewis Hine</title>
-    <episode-num system="original-air-date">19840929000000 +0000</episode-num>
-    <desc>America and Lewis Hine is an award-winning documentary narrated by Jason Robards, Jr. and Maureen Stapleton, which portrays the life and times of America’s pioneer social photographer, Lewis Hine, who recorded the development of industrial America.</desc>
-    <icon src="https://images.pluto.tv/episodes/6041739b4a69b8001a393d48/poster_1792694528246.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>19840929</date>
-    <series-id system="pluto">6041739a4a69b8001a393d42</series-id>
-    <category>Documentary</category>
-    <category>Movie</category>
-  </programme>
-  <programme channel="5a4d35dfa5c02e717a234f86" start="20261230225800 +0000" stop="20261230232800 +0000">
-    <title>Battlefront: WWII Road To Victory</title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="pluto">697f86942d86f8753595e34c</episode-num>
-    <episode-num system="original-air-date">20010925000000 +0000</episode-num>
-    <desc>Before the sneak attack on Pearl Harbor, the Japanese initiate the Pacific War by firing on the British in Malaya. Their route to the rubber-rich nation takes them into Singapore, the World's most armed fortress.</desc>
-    <icon src="https://images.pluto.tv/series/697bd15de943377c698faed5/tile_1769722206514.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20010925</date>
-    <series-id system="pluto">697bd15de943377c698faed5</series-id>
-    <sub-title>The Fall of Singapore (October 1941)</sub-title>
-    <category>Documentary</category>
+  <programme channel="5812bd9f249444e05d09cc4e" start="20261231160000 +0000" stop="20261231165900 +0000">
+    <title>Above the Rocky Mountains</title>
+    <live />
+    <episode-num system="original-air-date">20261231160000 +0000</episode-num>
+    <desc>Showcasing one of the world's most famous mountain ranges, Banff National Park, from a higher perspective and is paired with healing music and subtle real-life nature sounds; soaring over places like Lake Louise and more from the Canadian Rockies.</desc>
+    <icon src="https://images.pluto.tv/series/632a936e48fe5f0013f873b4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">632a936e48fe5f0013f873b4</series-id>
     <category>Series</category>
-  </programme>
-  <programme channel="5a4d35dfa5c02e717a234f86" start="20261230232800 +0000" stop="20261230235800 +0000">
-    <title>Battlefront: WWII Road To Victory</title>
-    <episode-num system="onscreen">S01E09</episode-num>
-    <episode-num system="pluto">697f87fc71e7de966eac8ff0</episode-num>
-    <episode-num system="original-air-date">20010925000000 +0000</episode-num>
-    <desc>During a two-hour surprise attack on the American Pacific fleet anchored at Pearl Harbor, Japanese navy pilots score a near-complete victory.</desc>
-    <icon src="https://images.pluto.tv/series/697bd15de943377c698faed5/tile_1769722206514.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20010925</date>
-    <series-id system="pluto">697bd15de943377c698faed5</series-id>
-    <sub-title>Pearl Harbor (December 7, 1941)</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
+    <category>Faith &amp; Spirituality</category>
   </programme>
   <programme channel="5a4d35dfa5c02e717a234f86" start="20261230235800 +0000" stop="20261231002800 +0000">
     <title>Battlefront: WWII Road To Victory</title>
@@ -1787686,32 +1787639,30 @@ Will your anchor hold in the coming storm?</desc>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="6000a6f4c3f8550008fc9b91" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title>Mountain Men</title>
-    <episode-num system="onscreen">S04E414</episode-num>
-    <episode-num system="pluto">5db1ee21dc8a83b8e29f9e35</episode-num>
-    <episode-num system="original-air-date">20150917000000 +0000</episode-num>
-    <desc>Marty makes a gamble that changes everything; a storm batters Eustace and Preston during their final push.</desc>
-    <icon src="https://images.pluto.tv/series/5db1ee20dc8a83b8e29f9e09/tile_1781739001397.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20150917</date>
-    <series-id system="pluto">5db1ee20dc8a83b8e29f9e09</series-id>
-    <sub-title>Winter's Gamble</sub-title>
+  <programme channel="5a4d35dfa5c02e717a234f86" start="20261231141300 +0000" stop="20261231151300 +0000">
+    <title>20th Century with Mike Wallace</title>
+    <episode-num system="onscreen">S01E113</episode-num>
+    <episode-num system="pluto">6297ad66cb032400134ac43e</episode-num>
+    <episode-num system="original-air-date">19981028000000 +0000</episode-num>
+    <desc>Look back at the early days of America's space program and the race to space with the Soviet Union during the height of the Cold War.</desc>
+    <icon src="https://images.pluto.tv/series/62793d509f694b001375dff7/tile_1778770082988.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19981028</date>
+    <series-id system="pluto">62793d509f694b001375dff7</series-id>
+    <sub-title>Pioneers in Space</sub-title>
     <category>Documentary</category>
-    <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="6000a6f4c3f8550008fc9b91" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title>Swamp People</title>
-    <episode-num system="onscreen">S05E21</episode-num>
-    <episode-num system="pluto">629a6428aefb2900143ad49a</episode-num>
-    <episode-num system="original-air-date">20140707000000 +0000</episode-num>
-    <desc>Over the years, alligator hunters in the swamps of Southern Louisiana have risked both life and limb to fill their tags. And while every day on the swamp presents a new fight, there are a select few encounters that stand out from the rest.</desc>
-    <icon src="https://images.pluto.tv/series/5dc9b8c1510729221d0993fd/tile_1781739721430.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20140707</date>
-    <series-id system="pluto">5dc9b8c1510729221d0993fd</series-id>
-    <sub-title>Swamp People: Lethal Encounters</sub-title>
-    <category>Human Interest</category>
-    <category>Reality</category>
+  <programme channel="5a4d35dfa5c02e717a234f86" start="20261231151300 +0000" stop="20261231161300 +0000">
+    <title>20th Century with Mike Wallace</title>
+    <episode-num system="onscreen">S01E107</episode-num>
+    <episode-num system="pluto">6297a7cb73db9e0013700c25</episode-num>
+    <episode-num system="original-air-date">19981012000000 +0000</episode-num>
+    <desc>The 20th Century looks back at Fidel Castro, his Communist revolution and forty years of confrontation with the United States.</desc>
+    <icon src="https://images.pluto.tv/series/62793d509f694b001375dff7/tile_1778770082988.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19981012</date>
+    <series-id system="pluto">62793d509f694b001375dff7</series-id>
+    <sub-title>Cuba and Castro</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
   <programme channel="6000a6f4c3f8550008fc9b91" start="20261231000000 +0000" stop="20261231010000 +0000">
@@ -1787912,30 +1787863,30 @@ Will your anchor hold in the coming storm?</desc>
     <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="640a64bd73e013000893d4e0" start="20261230211500 +0000" stop="20261230221600 +0000">
-    <title>Wild Canada</title>
-    <live />
-    <episode-num system="original-air-date">20261230211500 +0000</episode-num>
-    <desc>Meeting a pronghorn antelope, wolverines and beavers in the boreal forest and prairies.</desc>
-    <icon src="https://images.pluto.tv/series/696a535fb9f75c652fb04ce3/tile_1768575840092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">696a535fb9f75c652fb04ce3</series-id>
-    <sub-title>The Heartland</sub-title>
-    <category>Educational</category>
-    <category>Science</category>
+  <programme channel="6000a6f4c3f8550008fc9b91" start="20261231150000 +0000" stop="20261231160000 +0000">
+    <title>Ax Men</title>
+    <episode-num system="onscreen">S04E09</episode-num>
+    <episode-num system="pluto">65ef33236ef49d00138bb315</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>At Rygaard, Craig's secret weapon arrives with a bang... but the crew's welcome of the new guy is far from warm. In Florida, Collins and Smith go log-for-log.</desc>
+    <icon src="https://mam-assets.clusters.pluto.tv/assets/manual/462d812e-76d5-418a-93fc-e00749f931fe.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">5851e3673d720d86ded5819b</series-id>
+    <sub-title>Lock And Load</sub-title>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="640a64bd73e013000893d4e0" start="20261230221600 +0000" stop="20261230231700 +0000">
-    <title>Wild Canada</title>
-    <live />
-    <episode-num system="original-air-date">20261230221600 +0000</episode-num>
-    <desc>A look at Canada's beautiful scenery and wildlife, including polar bear cubs, a young caribou and eider ducks diving for mussels.</desc>
-    <icon src="https://images.pluto.tv/series/696a535fb9f75c652fb04ce3/tile_1768575840092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">696a535fb9f75c652fb04ce3</series-id>
-    <sub-title>Ice Edge</sub-title>
-    <category>Educational</category>
-    <category>Science</category>
+  <programme channel="6000a6f4c3f8550008fc9b91" start="20261231160000 +0000" stop="20261231170000 +0000">
+    <title>Ax Men</title>
+    <episode-num system="onscreen">S04E10</episode-num>
+    <episode-num system="pluto">65ef32f76ef49d00138ba840</episode-num>
+    <episode-num system="original-air-date">20110220000000 +0000</episode-num>
+    <desc>As the season reaches the halfway mark, logging country is feeling the pressure. In Florida, Swilley gets hooked in a pile of rusty metal.</desc>
+    <icon src="https://mam-assets.clusters.pluto.tv/assets/manual/462d812e-76d5-418a-93fc-e00749f931fe.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20110220</date>
+    <series-id system="pluto">5851e3673d720d86ded5819b</series-id>
+    <sub-title>Fallout Zone</sub-title>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261230231700 +0000" stop="20261231001600 +0000">
@@ -1787948,8 +1787899,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">6b1869745c442a5ee06e29ed</series-id>
     <sub-title>Giraffes: The Forgotten Giants</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231001600 +0000" stop="20261231012000 +0000">
     <title>Nature</title>
@@ -1787961,8 +1787912,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Crown of the Continent: Waterton/Glacier National Park</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231012000 +0000" stop="20261231022100 +0000">
     <title>Nature</title>
@@ -1787974,8 +1787925,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Yosemite</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231022100 +0000" stop="20261231032800 +0000">
     <title>Nature</title>
@@ -1787987,8 +1787938,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>The Colorado</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231032800 +0000" stop="20261231043100 +0000">
     <title>Nature</title>
@@ -1788000,8 +1787951,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Life in Death Valley</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231043100 +0000" stop="20261231053700 +0000">
     <title>Nature</title>
@@ -1788013,8 +1787964,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Saguaro: Sentinel of the Desert</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231053700 +0000" stop="20261231063900 +0000">
     <title>Nature</title>
@@ -1788026,8 +1787977,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>In the Valley of the Wolves</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231063900 +0000" stop="20261231074100 +0000">
     <title>Nature</title>
@@ -1788039,8 +1787990,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Clash: Encounters of Bears and Wolves</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231074100 +0000" stop="20261231084000 +0000">
     <title>Natural World</title>
@@ -1788052,8 +1788003,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">6a7639ac925ff998a613f840</series-id>
     <sub-title>The Wolf That Changed America</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231084000 +0000" stop="20261231094300 +0000">
     <title>Nature</title>
@@ -1788065,8 +1788016,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>The Good, the Bad, and the Grizzly</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231094300 +0000" stop="20261231104400 +0000">
     <title>Nature</title>
@@ -1788078,8 +1788029,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Super Hummingbirds</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231104400 +0000" stop="20261231115100 +0000">
     <title>Nature</title>
@@ -1788091,8 +1788042,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>The Colorado</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231115100 +0000" stop="20261231125400 +0000">
     <title>Nature</title>
@@ -1788104,8 +1788055,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Life in Death Valley</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231125400 +0000" stop="20261231135500 +0000">
     <title>Nature</title>
@@ -1788117,8 +1788068,8 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>Yosemite</sub-title>
     <category>Educational</category>
-    <category>Science</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="640a64bd73e013000893d4e0" start="20261231135500 +0000" stop="20261231145700 +0000">
     <title>Nature</title>
@@ -1788130,36 +1788081,34 @@ Will your anchor hold in the coming storm?</desc>
     <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
     <sub-title>In the Valley of the Wolves</sub-title>
     <category>Educational</category>
+    <category>Series</category>
     <category>Science</category>
-    <category>Series</category>
   </programme>
-  <programme channel="64e561a4354251000823a0e0" start="20261230211500 +0000" stop="20261230221500 +0000">
-    <title>Ghost Hunters: Paranormal Pioneers</title>
-    <episode-num system="onscreen">S08E23</episode-num>
-    <episode-num system="pluto">64f8c77dd65d070014e08d36</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>On this episode of Ghost Hunters, TAPS travels to Gloucester, Massachusetts to investigate Hammond Castle.</desc>
-    <icon src="https://images.pluto.tv/series/64f8c6add65d070014deec42/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">64f8c6add65d070014deec42</series-id>
-    <sub-title>Paranormal Pioneers</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="640a64bd73e013000893d4e0" start="20261231145700 +0000" stop="20261231155900 +0000">
+    <title>Nature</title>
+    <live />
+    <episode-num system="original-air-date">20261231145700 +0000</episode-num>
+    <desc>Each time the grizzly and the wolf meet in Yellowstone National Park, one of them has a tactical advantage.</desc>
+    <icon src="https://images.pluto.tv/series/641b6c8e72e1ff001ae10861/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">641b6c8e72e1ff001ae10861</series-id>
+    <sub-title>Clash: Encounters of Bears and Wolves</sub-title>
+    <category>Educational</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
-  <programme channel="64e561a4354251000823a0e0" start="20261230221500 +0000" stop="20261230231500 +0000">
-    <title>Ghost Hunters: Higher Dead/ucation</title>
-    <episode-num system="onscreen">S08E24</episode-num>
-    <episode-num system="pluto">64f8c797d65d070014e0a26e</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>On this episode of Ghost Hunters, TAPS travels to Bowling Green, Kentucky to investigate Western Kentucky University's three stories of death and terrifying paranormal activity.</desc>
-    <icon src="https://images.pluto.tv/series/64f8c6add65d070014deec42/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">64f8c6add65d070014deec42</series-id>
-    <sub-title>Higher Dead/ucation</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="640a64bd73e013000893d4e0" start="20261231155900 +0000" stop="20261231165800 +0000">
+    <title>Natural World</title>
+    <live />
+    <episode-num system="original-air-date">20261231155900 +0000</episode-num>
+    <desc>See how a man's mission to kill a wolf had a lasting impact on wilderness preservation.</desc>
+    <icon src="https://images.pluto.tv/series/6a7639ac925ff998a613f840/tile_1786132909053.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">6a7639ac925ff998a613f840</series-id>
+    <sub-title>The Wolf That Changed America</sub-title>
+    <category>Educational</category>
     <category>Series</category>
+    <category>Science</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261230231500 +0000" stop="20261231001500 +0000">
     <title>Ghost Hunters: Due Date With Death</title>
@@ -1788171,9 +1788120,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Due Date With Death</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231001500 +0000" stop="20261231011500 +0000">
     <title>Ghost Hunters: Haunted Home for the Holidays</title>
@@ -1788185,9 +1788134,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20121205</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Haunted Home for the Holidays</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231011500 +0000" stop="20261231021500 +0000">
     <title>Ghost Hunters: Hollywood Horror Stories</title>
@@ -1788199,9 +1788148,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20130116</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Hollywood Horror Stories</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231021500 +0000" stop="20261231031500 +0000">
     <title>Ghost Hunters: Ghost Mission</title>
@@ -1788213,9 +1788162,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Ghost Mission</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231031500 +0000" stop="20261231041500 +0000">
     <title>Ghost Hunters: Prescription For Fear</title>
@@ -1788227,9 +1788176,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Prescription For Fear</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231041500 +0000" stop="20261231051500 +0000">
     <title>Ghost Hunters: Permanent Residents</title>
@@ -1788241,9 +1788190,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Permanent Residents</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231051500 +0000" stop="20261231061500 +0000">
     <title>Ghost Hunters: All Ghosts On Deck</title>
@@ -1788255,9 +1788204,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>All Ghosts On Deck</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231061500 +0000" stop="20261231071500 +0000">
     <title>Ghost Hunters: Ghosts From Hale</title>
@@ -1788269,9 +1788218,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Ghosts From Hale</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231071500 +0000" stop="20261231081500 +0000">
     <title>Ghost Hunters: Scream Park</title>
@@ -1788283,9 +1788232,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Scream Park</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231081500 +0000" stop="20261231091500 +0000">
     <title>Ghost Hunters: The Ghost Hasn't Left the Building</title>
@@ -1788297,9 +1788246,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>The Ghost Hasn't Left the Building</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231091500 +0000" stop="20261231101500 +0000">
     <title>Ghost Hunters: Ghost Friends Forever</title>
@@ -1788311,9 +1788260,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Ghost Friends Forever</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231101500 +0000" stop="20261231111500 +0000">
     <title>Ghost Hunters: Vintage Spirits</title>
@@ -1788325,9 +1788274,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Vintage Spirits</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231111500 +0000" stop="20261231121500 +0000">
     <title>Ghost Hunters: Hoover Damned</title>
@@ -1788339,9 +1788288,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Hoover Damned</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231121500 +0000" stop="20261231131500 +0000">
     <title>Ghost Hunters: Something in the Water</title>
@@ -1788353,9 +1788302,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20130717</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Something in the Water</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="64e561a4354251000823a0e0" start="20261231131500 +0000" stop="20261231141500 +0000">
     <title>Ghost Hunters: Undying Love</title>
@@ -1788367,45 +1788316,37 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">64f8c6add65d070014deec42</series-id>
     <sub-title>Undying Love</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
     <category>Paranormal</category>
-    <category>Reality</category>
-    <category>Series</category>
   </programme>
-  <programme channel="6565413e4261ca0008215320" start="20261230214500 +0000" stop="20261230223500 +0000">
-    <title>Picker Sisters</title>
-    <live />
-    <episode-num system="original-air-date">20261230214500 +0000</episode-num>
-    <desc>Tanya and Tracy pick their way through crane yards, boatyards and backyards in the deep South; Alan misinterprets the designers' vision.</desc>
-    <icon src="https://images.pluto.tv/series/6ada1bbc4452050dd550890f/tile_1792678845183.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6ada1bbc4452050dd550890f</series-id>
-    <sub-title>The Dos and Don'ts of Life on the Road</sub-title>
+  <programme channel="64e561a4354251000823a0e0" start="20261231141500 +0000" stop="20261231151500 +0000">
+    <title>Ghost Hunters: The Coroner's Case</title>
+    <episode-num system="onscreen">S09E14</episode-num>
+    <episode-num system="pluto">64f8c7d3d65d070014e0d64f</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>On this episode of Ghost Hunters, TAPS is called to Shreveport, Louisiana where the employees and owner of the Rendall Building are experiencing terrifying paranormal activity.</desc>
+    <icon src="https://images.pluto.tv/series/64f8c6add65d070014deec42/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">64f8c6add65d070014deec42</series-id>
+    <sub-title>The Coroner's Case</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
-  <programme channel="6565413e4261ca0008215320" start="20261230223500 +0000" stop="20261230230000 +0000">
-    <title>Picker Sisters</title>
-    <live />
-    <episode-num system="original-air-date">20261230223500 +0000</episode-num>
-    <desc>Tanya and Tracy sift through the attic of an old peanut shop, a junkyard and a defunct hospital; Alan contends with the hefty weight of the purchased pieces.</desc>
-    <icon src="https://images.pluto.tv/series/6ada1bbc4452050dd550890f/tile_1792678845183.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6ada1bbc4452050dd550890f</series-id>
-    <sub-title>Pickin' for Peanuts</sub-title>
+  <programme channel="64e561a4354251000823a0e0" start="20261231151500 +0000" stop="20261231161500 +0000">
+    <title>Ghost Hunters: Shock Island / Asylum &amp; Testing Lab / The Surf Hotel</title>
+    <episode-num system="onscreen">S09E15</episode-num>
+    <episode-num system="pluto">64f8c7c5d65d070014e0caf1</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>On this episode of Ghost Hunters, TAPS travels to Scott Township, Pennsylvania to investigate the Pennsylvania Asylum and Testing Lab.</desc>
+    <icon src="https://images.pluto.tv/series/64f8c6add65d070014deec42/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">64f8c6add65d070014deec42</series-id>
+    <sub-title>Shock Island / Asylum &amp; Testing Lab / The Surf Hotel</sub-title>
     <category>Reality</category>
     <category>Series</category>
-  </programme>
-  <programme channel="6565413e4261ca0008215320" start="20261230230000 +0000" stop="20261230234800 +0000">
-    <title>Picker Sisters</title>
-    <live />
-    <episode-num system="original-air-date">20261230230000 +0000</episode-num>
-    <desc>Tracy and Tanya discover a vintage motorcycle in Mississippi; Alan hopes to deliver stunning transformations.</desc>
-    <icon src="https://images.pluto.tv/series/6ada1bbc4452050dd550890f/tile_1792678845183.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6ada1bbc4452050dd550890f</series-id>
-    <sub-title>Motorcycles and Meat Sauce</sub-title>
-    <category>Reality</category>
-    <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="6565413e4261ca0008215320" start="20261230234800 +0000" stop="20261231003800 +0000">
     <title>Aussie Pickers</title>
@@ -1788623,43 +1788564,28 @@ Will your anchor hold in the coming storm?</desc>
     <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="65775d29dfed030008cb3db2" start="20261230211600 +0000" stop="20261230220800 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6565413e4261ca0008215320" start="20261231142400 +0000" stop="20261231151600 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230211600 +0000</episode-num>
-    <desc>Named one of the seven engineering wonders of the modern age, the Chesapeake Bay Bridge and Tunnel connects Virginia proper with its easternmost landmass; stretching 17 miles across the historic bay, the structure includes highways and islands.</desc>
-    <icon src="https://images.pluto.tv/series/65d8d64d5c25f60013ec9494/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231142400 +0000</episode-num>
+    <desc>The guys uncover a former firefighter's stockpile which includes a rare piece of space-age history; Frank's plan goes up in smoke.</desc>
+    <icon src="https://images.pluto.tv/series/6ace743a3830afefd5f2189a/tile_1791915082148.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65d8d64d5c25f60013ec9494</series-id>
-    <sub-title>Chesapeake Bay Bridge &amp; Tunnel</sub-title>
-    <category>Educational</category>
-    <category>History</category>
+    <series-id system="pluto">6ace743a3830afefd5f2189a</series-id>
+    <sub-title>One Giant Pick for Mankind</sub-title>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="65775d29dfed030008cb3db2" start="20261230220800 +0000" stop="20261230225900 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6565413e4261ca0008215320" start="20261231151600 +0000" stop="20261231160800 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230220800 +0000</episode-num>
-    <desc>The minds of the off-kilter geniuses who thought up off-the-mark concepts; some tinkerers' musings were merely ahead of their time and deemed flops during the inventor's lifetime, but others were just plain bad.</desc>
-    <icon src="https://images.pluto.tv/series/65d8d64d5c25f60013ec9494/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231151600 +0000</episode-num>
+    <desc>A junkyard wizard has an Oktoberfest gem with Frank Fritz's name written all over it.</desc>
+    <icon src="https://images.pluto.tv/series/6ace743a3830afefd5f2189a/tile_1791915082148.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65d8d64d5c25f60013ec9494</series-id>
-    <sub-title>Failed Inventions</sub-title>
-    <category>Educational</category>
-    <category>History</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="65775d29dfed030008cb3db2" start="20261230225900 +0000" stop="20261230235000 +0000">
-    <title>Modern Marvels</title>
-    <live />
-    <episode-num system="original-air-date">20261230225900 +0000</episode-num>
-    <desc>Thomas Edison's electric light is his best known invention, but the familiar light bulb is only the most obvious element of Edison's accomplishment; he also created from scratch a delivery system for his light.</desc>
-    <icon src="https://images.pluto.tv/series/65d8d64d5c25f60013ec9494/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">65d8d64d5c25f60013ec9494</series-id>
-    <sub-title>The Edison Effect, The Electric Light</sub-title>
-    <category>Educational</category>
-    <category>History</category>
+    <series-id system="pluto">6ace743a3830afefd5f2189a</series-id>
+    <sub-title>Junkyard Wizard</sub-title>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
   <programme channel="65775d29dfed030008cb3db2" start="20261230235000 +0000" stop="20261231004300 +0000">
@@ -1788883,28 +1788809,28 @@ Will your anchor hold in the coming storm?</desc>
     <category>History</category>
     <category>Series</category>
   </programme>
-  <programme channel="66b646f9cd0d3100086af83c" start="20261230210200 +0000" stop="20261230230400 +0000">
-    <title>60 Minutes</title>
+  <programme channel="65775d29dfed030008cb3db2" start="20261231142100 +0000" stop="20261231151600 +0000">
+    <title>Firefighting!</title>
     <live />
-    <episode-num system="original-air-date">20261230210200 +0000</episode-num>
-    <desc>Reports on the Arctic.</desc>
-    <icon src="https://images.pluto.tv/series/66d73383a0ed4700131b3177/tile_1792804920319.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231142100 +0000</episode-num>
+    <desc>The work of arson detectives, from a suspicious fire in Houston to the motives behind recent church fires.</desc>
+    <icon src="https://images.pluto.tv/series/6933c6e082c5f9296d926780/tile_1792783354614.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">66d73383a0ed4700131b3177</series-id>
-    <sub-title>The Arctic</sub-title>
+    <series-id system="pluto">6933c6e082c5f9296d926780</series-id>
+    <sub-title>The Arson Detectives</sub-title>
     <category>Educational</category>
     <category>History</category>
     <category>Series</category>
   </programme>
-  <programme channel="66b646f9cd0d3100086af83c" start="20261230230400 +0000" stop="20261230235500 +0000">
-    <title>60 Minutes</title>
+  <programme channel="65775d29dfed030008cb3db2" start="20261231151600 +0000" stop="20261231160900 +0000">
+    <title>Modern Marvels</title>
     <live />
-    <episode-num system="original-air-date">20261230230400 +0000</episode-num>
-    <desc>60 Minutes speaks with FDA Commissioner Dr. Marty Makary in his first television interview since resigning, reports on Singapore's position in the AI arms race between the US and China and profiles singer-songwriter Olivia Rodrigo.</desc>
-    <icon src="https://images.pluto.tv/series/6b2c6f62f734a189b20f8a09/tile_1798100541220.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231151600 +0000</episode-num>
+    <desc>Advancements in rescue technology, including the Jaws of Life and a Searchcam system that locates buried victims.</desc>
+    <icon src="https://images.pluto.tv/series/65d8d64d5c25f60013ec9494/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">6b2c6f62f734a189b20f8a09</series-id>
-    <sub-title>Season 59: December 20, 2026</sub-title>
+    <series-id system="pluto">65d8d64d5c25f60013ec9494</series-id>
+    <sub-title>Rescue Equipment</sub-title>
     <category>Educational</category>
     <category>History</category>
     <category>Series</category>
@@ -1789116,28 +1789042,17 @@ Will your anchor hold in the coming storm?</desc>
     <category>History</category>
     <category>Series</category>
   </programme>
-  <programme channel="66df8a29b25d2b0008fc5fe0" start="20261230211000 +0000" stop="20261230221200 +0000">
-    <title>Serial Psyche</title>
+  <programme channel="66b646f9cd0d3100086af83c" start="20261231145900 +0000" stop="20261231160100 +0000">
+    <title>60 Minutes</title>
     <live />
-    <episode-num system="original-air-date">20261230211000 +0000</episode-num>
-    <desc>Some serial killers are driven by a hatred for humankind, while others seek revenge for their abusive childhoods; some simply love to kill; a look at a killer labeled America's most meticulous serial killer, Israel Keyes.</desc>
-    <icon src="https://images.pluto.tv/series/673fa70a8d00c60014b05846/tile_1752358238168.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231145900 +0000</episode-num>
+    <desc>Ukrainian President Volodymyr Zelenskyy; the rich history and breathtaking landscapes of Greenland; the dancing, back-flipping, lip-syncing almost-baseball team, the Savannah Bananas.</desc>
+    <icon src="https://images.pluto.tv/series/66d73383a0ed4700131b3177/tile_1792804920319.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">673fa70a8d00c60014b05846</series-id>
-    <sub-title>Cold and Calculating Killers</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="66df8a29b25d2b0008fc5fe0" start="20261230221200 +0000" stop="20261230231400 +0000">
-    <title>Hungry Games: Alaska's Big Bear Challenge</title>
-    <live />
-    <episode-num system="original-air-date">20261230221200 +0000</episode-num>
-    <desc>The Stage 1 winners and some tough new recruits dash to cash on July's salmon feast; BigBoi embarks on a food-finding road trip, QuadMom and RedBack are welcomed to the feast and BoldFace keeps her surviving cub safe.</desc>
-    <icon src="https://images.pluto.tv/series/68d37bc10a7c328ed5d91597/tile_1758702511353.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">68d37bc10a7c328ed5d91597</series-id>
-    <sub-title>Slammin' Salmon</sub-title>
-    <category>Documentary</category>
+    <series-id system="pluto">66d73383a0ed4700131b3177</series-id>
+    <sub-title>Zelenskyy; Greenland; Banana Ball</sub-title>
+    <category>Educational</category>
+    <category>History</category>
     <category>Series</category>
   </programme>
   <programme channel="66df8a29b25d2b0008fc5fe0" start="20261230231400 +0000" stop="20261231001300 +0000">
@@ -1789329,29 +1789244,14 @@ Will your anchor hold in the coming storm?</desc>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="5d4af1803e7983b391d73b13" start="20261230214938 +0000" stop="20261230224238 +0000">
-    <title>Museum Secrets: Inside the Vatican</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">5fb62ce99143a60013998ca4</episode-num>
-    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
-    <desc>From Michelangelo’s Sistine Chapel frescoes to the fall of the Knights Templar, discover the secrets inside the Vatican Museums.</desc>
-    <icon src="https://images.pluto.tv/series/5fb62ce89143a60013998c60/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20110101</date>
-    <series-id system="pluto">5fb62ce89143a60013998c60</series-id>
-    <sub-title>Inside the Vatican</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="5d4af1803e7983b391d73b13" start="20261230224238 +0000" stop="20261230233538 +0000">
-    <title>Museum Secrets: Inside the National Museum of Anthropology, Mexico City</title>
-    <episode-num system="onscreen">S02E04</episode-num>
-    <episode-num system="pluto">5fb62cf09143a60013998dea</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>From ancient athletes who kick a severed head to a peasant dress that brings down an empire, discover the secrets inside the National Museum of Anthropology.</desc>
-    <icon src="https://images.pluto.tv/series/5fb62ce89143a60013998c60/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">5fb62ce89143a60013998c60</series-id>
-    <sub-title>Inside the National Museum of Anthropology, Mexico City</sub-title>
+  <programme channel="66df8a29b25d2b0008fc5fe0" start="20261231150500 +0000" stop="20261231160300 +0000">
+    <title>Queen Of The Hunt</title>
+    <live />
+    <episode-num system="original-air-date">20261231150500 +0000</episode-num>
+    <desc>The filmmaker traces the journey of a feline predator striving to overcome the challenges of the wild and survive harsh conditions.</desc>
+    <icon src="https://images.pluto.tv/series/690c954769032f4edf2bee85/tile_1789942776899.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">690c954769032f4edf2bee85</series-id>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
@@ -1789576,30 +1789476,30 @@ Will your anchor hold in the coming storm?</desc>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="5f27bbe4779de70007a6d1c1" start="20261230213500 +0000" stop="20261230222800 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S04E12</episode-num>
-    <episode-num system="pluto">5f2950ff11fda70008254de8</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Despite mysterious and unnerving warnings from locals, the Ghost Hunters face their fears and stay on mission: to help people confront terrifying paranormal encounters that have shaken them to their core.</desc>
-    <icon src="https://images.pluto.tv/series/5f17f19090a888001af8c72a/tile_1776720253830.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
-    <sub-title>Episode 12</sub-title>
-    <category>Paranormal</category>
+  <programme channel="5d4af1803e7983b391d73b13" start="20261231143638 +0000" stop="20261231152938 +0000">
+    <title>Museum Secrets: Inside the Louvre</title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="pluto">5fb62ce99143a60013998cc4</episode-num>
+    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
+    <desc>From murdered kings to stolen masterpieces, discover the secrets inside the Louvre.</desc>
+    <icon src="https://images.pluto.tv/series/5fb62ce89143a60013998c60/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20110101</date>
+    <series-id system="pluto">5fb62ce89143a60013998c60</series-id>
+    <sub-title>Inside the Louvre</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="5f27bbe4779de70007a6d1c1" start="20261230222800 +0000" stop="20261230232100 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S04E13</episode-num>
-    <episode-num system="pluto">5f29510abab9b3000803d71a</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Despite mysterious and unnerving warnings from locals, the Ghost Hunters face their fears and stay on mission: to help people confront terrifying paranormal encounters that have shaken them to their core.</desc>
-    <icon src="https://images.pluto.tv/series/5f17f19090a888001af8c72a/tile_1776720253830.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
-    <sub-title>Episode 13</sub-title>
-    <category>Thriller</category>
+  <programme channel="5d4af1803e7983b391d73b13" start="20261231152938 +0000" stop="20261231162238 +0000">
+    <title>Museum Secrets: Inside the Chateau of Versailles, Paris</title>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <episode-num system="pluto">5fb62cf59143a60013998f03</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>From the schemes of Marie Antoinette to the spectrum of a star that reveals the origin of human life, discover the secrets inside the Chateau of Versailles.</desc>
+    <icon src="https://images.pluto.tv/series/5fb62ce89143a60013998c60/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">5fb62ce89143a60013998c60</series-id>
+    <sub-title>Inside the Chateau of Versailles, Paris</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261230232100 +0000" stop="20261231001400 +0000">
@@ -1789612,8 +1789512,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 14</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231001400 +0000" stop="20261231010700 +0000">
     <title>Ghost Hunters</title>
@@ -1789625,8 +1789525,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 15</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231010700 +0000" stop="20261231020000 +0000">
     <title>Ghost Hunters</title>
@@ -1789638,8 +1789538,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 16</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231020000 +0000" stop="20261231025300 +0000">
     <title>Ghost Hunters</title>
@@ -1789651,8 +1789551,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 17</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231025300 +0000" stop="20261231034600 +0000">
     <title>Ghost Hunters</title>
@@ -1789664,8 +1789564,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 18</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231034600 +0000" stop="20261231043900 +0000">
     <title>Ghost Hunters</title>
@@ -1789677,8 +1789577,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 19</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231043900 +0000" stop="20261231053200 +0000">
     <title>Ghost Hunters</title>
@@ -1789690,8 +1789590,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 20</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231053200 +0000" stop="20261231062500 +0000">
     <title>Ghost Hunters</title>
@@ -1789703,8 +1789603,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 21</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231062500 +0000" stop="20261231071800 +0000">
     <title>Ghost Hunters</title>
@@ -1789716,8 +1789616,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 22</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231071800 +0000" stop="20261231081100 +0000">
     <title>Ghost Hunters</title>
@@ -1789729,8 +1789629,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 23</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231081100 +0000" stop="20261231090400 +0000">
     <title>Ghost Hunters</title>
@@ -1789742,8 +1789642,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 24</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231090400 +0000" stop="20261231095700 +0000">
     <title>Ghost Hunters</title>
@@ -1789755,8 +1789655,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 25</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231095700 +0000" stop="20261231105000 +0000">
     <title>Ghost Hunters</title>
@@ -1789768,8 +1789668,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 26</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231105000 +0000" stop="20261231114300 +0000">
     <title>Ghost Hunters</title>
@@ -1789781,8 +1789681,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20200101</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Episode 27</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231114300 +0000" stop="20261231123700 +0000">
     <title>Ghost Hunters: Betsy Ross House</title>
@@ -1789794,8 +1789694,8 @@ Will your anchor hold in the coming storm?</desc>
     <date>20090311</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Betsy Ross House</sub-title>
-    <category>Paranormal</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231123700 +0000" stop="20261231133100 +0000">
     <title>Ghost Hunters: Star Island</title>
@@ -1789807,9 +1789707,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20090318</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Star Island</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="5f27bbe4779de70007a6d1c1" start="20261231133100 +0000" stop="20261231142500 +0000">
     <title>Ghost Hunters: Edith Wharton Estate</title>
@@ -1789821,50 +1789721,35 @@ Will your anchor hold in the coming storm?</desc>
     <date>20090325</date>
     <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
     <sub-title>Edith Wharton Estate</sub-title>
+    <category>Series</category>
     <category>Paranormal</category>
-    <category>Series</category>
   </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230211200 +0000" stop="20261230220400 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">646e186cf2a541001ba8a9cc</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>A flooding river threatens Ken’s gold camp and after a screaming match one of his workers quits.  Karl hasn’t even started sluicing while Big Al goes after 'smart' gold, but his machines keep breaking down.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>No Deaths, No Worries</sub-title>
-    <category>Competition Reality</category>
+  <programme channel="5f27bbe4779de70007a6d1c1" start="20261231142500 +0000" stop="20261231151900 +0000">
+    <title>Ghost Hunters: Club Dead</title>
+    <episode-num system="onscreen">S05E04</episode-num>
+    <episode-num system="pluto">6311e3f88762280014a4dca1</episode-num>
+    <episode-num system="original-air-date">20090401000000 +0000</episode-num>
+    <desc>The TAPS team travels south to Ybor City, Florida to the historic Cuban Club.</desc>
+    <icon src="https://images.pluto.tv/series/5f17f19090a888001af8c72a/tile_1776720253830.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20090401</date>
+    <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
+    <sub-title>Club Dead</sub-title>
+    <category>Series</category>
+    <category>Paranormal</category>
+  </programme>
+  <programme channel="5f27bbe4779de70007a6d1c1" start="20261231151900 +0000" stop="20261231161300 +0000">
+    <title>Ghost Hunters: Soul Searching</title>
+    <episode-num system="onscreen">S05E05</episode-num>
+    <episode-num system="pluto">6311e3f88762280014a4dd0b</episode-num>
+    <episode-num system="original-air-date">20090408000000 +0000</episode-num>
+    <desc>For the first time ever, TAPS revisits Belcourt Castle in Newport, Rhode Island to investigate claims surrounding a deceased friend.</desc>
+    <icon src="https://images.pluto.tv/series/5f17f19090a888001af8c72a/tile_1776720253830.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20090408</date>
+    <series-id system="pluto">5f17f19090a888001af8c72a</series-id>
+    <sub-title>Soul Searching</sub-title>
     <category>Reality</category>
     <category>Series</category>
-  </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230220400 +0000" stop="20261230225600 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">646e1871f2a541001ba8ab15</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ken wonders if his gold camp is cursed while Karl copes with crew mistakes &amp; design flaws in the big machine his Dad built.  Bernie packs it in at McDame Creek and moves his whole operation - hoping his luck will change.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>The Curse of Moose Creek</sub-title>
-    <category>Competition Reality</category>
-    <category>Reality</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230225600 +0000" stop="20261230234800 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">646e1877f2a541001ba8abe5</episode-num>
-    <episode-num system="original-air-date">20221031000000 +0000</episode-num>
-    <desc>Ken blows up at a worker who disappears with a vital piece of equipment, and must decide if he’ll fire him.  Bernie finally hits pay dirt, but his joy tempered when his son is sick of the non-stop grind.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20221031</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>Gold Fever!</sub-title>
-    <category>Competition Reality</category>
-    <category>Reality</category>
-    <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230234800 +0000" stop="20261231004000 +0000">
     <title>Yukon Gold CA</title>
@@ -1789876,9 +1789761,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Hard Days Night</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231004000 +0000" stop="20261231013200 +0000">
     <title>Yukon Gold CA</title>
@@ -1789890,9 +1789775,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Never Say Die</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231013200 +0000" stop="20261231022400 +0000">
     <title>Yukon Gold CA</title>
@@ -1789904,9 +1789789,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Run for the Narrows</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231022400 +0000" stop="20261231031600 +0000">
     <title>Yukon Gold CA</title>
@@ -1789918,9 +1789803,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Winter Gamble</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231031600 +0000" stop="20261231040800 +0000">
     <title>Yukon Gold CA</title>
@@ -1789932,9 +1789817,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>The Last Stand</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231040800 +0000" stop="20261231050000 +0000">
     <title>Yukon Gold CA</title>
@@ -1789946,9 +1789831,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Freeze Up</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231050000 +0000" stop="20261231055200 +0000">
     <title>Timber Kings CA</title>
@@ -1789960,9 +1789845,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Behind the 8 Ball</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231055200 +0000" stop="20261231064400 +0000">
     <title>Timber Kings CA</title>
@@ -1789974,9 +1789859,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Giddy Up</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231064400 +0000" stop="20261231073600 +0000">
     <title>Timber Kings CA</title>
@@ -1789988,9 +1789873,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Reach for the Sky</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231073600 +0000" stop="20261231082800 +0000">
     <title>Timber Kings CA</title>
@@ -1790002,9 +1789887,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>All Shook Up</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231082800 +0000" stop="20261231092000 +0000">
     <title>Timber Kings CA</title>
@@ -1790016,9 +1789901,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Homes, Sweet Homes</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231092000 +0000" stop="20261231101200 +0000">
     <title>Timber Kings CA</title>
@@ -1790030,9 +1789915,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Truck Overboard</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231101200 +0000" stop="20261231110400 +0000">
     <title>Timber Kings CA</title>
@@ -1790044,9 +1789929,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Gone Fishing</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231110400 +0000" stop="20261231115600 +0000">
     <title>Timber Kings CA</title>
@@ -1790058,9 +1789943,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Heir Apparent</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231115600 +0000" stop="20261231124800 +0000">
     <title>Timber Kings CA</title>
@@ -1790072,9 +1789957,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Hard Hat &amp; Home</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231124800 +0000" stop="20261231134000 +0000">
     <title>Timber Kings CA</title>
@@ -1790086,9 +1789971,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Jolly Ole Island</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231134000 +0000" stop="20261231143200 +0000">
     <title>Timber Kings CA</title>
@@ -1790100,34 +1789985,37 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Peter in a Pickle</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
     <category>Family Viewing</category>
-    <category>Reality</category>
-    <category>Series</category>
   </programme>
-  <programme channel="6408ae8f9b39550008caf94f" start="20261230212300 +0000" stop="20261230221700 +0000">
-    <title>American Pickers</title>
-    <live />
-    <episode-num system="original-air-date">20261230212300 +0000</episode-num>
-    <desc>A homeowner opens up his amazing collection of "mantiques;" a Smokey Mountain's property that looks perfect; the guys get a warm welcome from Joe, a lifetime picker whose staggering collection spans over 30 buildings.</desc>
-    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
-    <sub-title>Keep Out!</sub-title>
-    <category>Entertainment</category>
+  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231143200 +0000" stop="20261231152400 +0000">
+    <title>Timber Kings CA</title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="pluto">6373f6e249f2ed0013a5597c</episode-num>
+    <episode-num system="original-air-date">20221031000000 +0000</episode-num>
+    <desc>Joel builds an enormous house in the wilderness for a millionaire client he’s never met, Bryan Sr. promises to make log furniture and Beat must deliver, while Peter plays the role of a lifetime.</desc>
+    <icon src="https://images.pluto.tv/series/6373efc0259abd0013f37442/tile_1790721366515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20221031</date>
+    <series-id system="pluto">6373efc0259abd0013f37442</series-id>
+    <sub-title>Wilderness Retreat</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
-  <programme channel="6408ae8f9b39550008caf94f" start="20261230221700 +0000" stop="20261230231000 +0000">
-    <title>American Pickers</title>
-    <live />
-    <episode-num system="original-air-date">20261230221700 +0000</episode-num>
-    <desc>Childhood friends and antiques collectors, Mike Wolfe and Frank Fritz, travel the United States looking for rare artifacts and national treasures.</desc>
-    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
-    <category>Entertainment</category>
+  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231152400 +0000" stop="20261231161600 +0000">
+    <title>Timber Kings CA</title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="pluto">6373f567cf6a6300136be857</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Beat’s schedule is thrown by German customs and there’s only one way to catch up, Bryan Sr. takes Peter to the wilderness and they harvest 200-foot trees.</desc>
+    <icon src="https://images.pluto.tv/series/6373efc0259abd0013f37442/tile_1790721366515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6373efc0259abd0013f37442</series-id>
+    <sub-title>German Efficiency</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="6408ae8f9b39550008caf94f" start="20261230231000 +0000" stop="20261231000300 +0000">
     <title>American Pickers</title>
@@ -1790336,40 +1790224,29 @@ Will your anchor hold in the coming storm?</desc>
     <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230211600 +0000" stop="20261230220800 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6408ae8f9b39550008caf94f" start="20261231141700 +0000" stop="20261231151000 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230211600 +0000</episode-num>
-    <desc>Named one of the seven engineering wonders of the modern age, the Chesapeake Bay Bridge and Tunnel connects Virginia proper with its easternmost landmass; stretching 17 miles across the historic bay, the structure includes highways and islands.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231141700 +0000</episode-num>
+    <desc>Circa 1920s "visible" gas pump designed to allow drivers to see the grade of fuel being pumped into their cars; Mike and Frank visit an opera house built in 1879 that has become home to vintage movie posters.</desc>
+    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>Chesapeake Bay Bridge &amp; Tunnel</sub-title>
-    <category>Documentary</category>
+    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
+    <sub-title>Invisible Pump</sub-title>
+    <category>Entertainment</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230220800 +0000" stop="20261230225900 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6408ae8f9b39550008caf94f" start="20261231151000 +0000" stop="20261231160300 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230220800 +0000</episode-num>
-    <desc>The minds of the off-kilter geniuses who thought up off-the-mark concepts; some tinkerers' musings were merely ahead of their time and deemed flops during the inventor's lifetime, but others were just plain bad.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231151000 +0000</episode-num>
+    <desc>Childhood friends and antiques collectors, Mike Wolfe and Frank Fritz, travel the United States looking for rare artifacts and national treasures.</desc>
+    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>Failed Inventions</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230225900 +0000" stop="20261230235000 +0000">
-    <title>Modern Marvels</title>
-    <live />
-    <episode-num system="original-air-date">20261230225900 +0000</episode-num>
-    <desc>Thomas Edison's electric light is his best known invention, but the familiar light bulb is only the most obvious element of Edison's accomplishment; he also created from scratch a delivery system for his light.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>The Edison Effect, The Electric Light</sub-title>
-    <category>Documentary</category>
+    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
+    <category>Entertainment</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
   <programme channel="6540ff2d770cf1000866b90a" start="20261230235000 +0000" stop="20261231004200 +0000">
@@ -1790576,32 +1790453,28 @@ Will your anchor hold in the coming storm?</desc>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="65cf8ace332fec00081e7ea2" start="20261230213400 +0000" stop="20261230222700 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S05E23</episode-num>
-    <episode-num system="pluto">661ecb714da6e30013db006c</episode-num>
-    <episode-num system="original-air-date">20091202000000 +0000</episode-num>
-    <desc>TAPS is called to the former home of one of the world's most famous authors in order to investigate a series of startling paranormal occurrences.</desc>
-    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20091202</date>
-    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
-    <sub-title>Mark Twain House</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="6540ff2d770cf1000866b90a" start="20261231142200 +0000" stop="20261231151600 +0000">
+    <title>Firefighting!</title>
+    <live />
+    <episode-num system="original-air-date">20261231142200 +0000</episode-num>
+    <desc>The work of arson detectives, from a suspicious fire in Houston to the motives behind recent church fires.</desc>
+    <icon src="https://images.pluto.tv/series/6933c8dd82c5f9296da1ca31/tile_1792783174626.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">6933c8dd82c5f9296da1ca31</series-id>
+    <sub-title>The Arson Detectives</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="65cf8ace332fec00081e7ea2" start="20261230222700 +0000" stop="20261230232000 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S05E24</episode-num>
-    <episode-num system="pluto">661ecb394da6e30013dacbaf</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>This week, TAPS takes a call from the American Legion in Pennsylvania where people are terrified by paranormals.</desc>
-    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
-    <sub-title>Unexplained Phenomena</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="6540ff2d770cf1000866b90a" start="20261231151600 +0000" stop="20261231160900 +0000">
+    <title>Modern Marvels</title>
+    <live />
+    <episode-num system="original-air-date">20261231151600 +0000</episode-num>
+    <desc>Advancements in rescue technology, including the Jaws of Life and a Searchcam system that locates buried victims.</desc>
+    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
+    <sub-title>Rescue Equipment</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261230232000 +0000" stop="20261231001300 +0000">
@@ -1790614,9 +1790487,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Hindenburg Crash Site</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231001300 +0000" stop="20261231010800 +0000">
     <title>Ghost Hunters</title>
@@ -1790628,9 +1790501,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Alcatraz</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231010800 +0000" stop="20261231020300 +0000">
     <title>Ghost Hunters</title>
@@ -1790642,9 +1790515,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100310</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Fort Ticonderoga</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231020300 +0000" stop="20261231025700 +0000">
     <title>Ghost Hunters</title>
@@ -1790656,9 +1790529,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Shamrock Spirits</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231025700 +0000" stop="20261231035100 +0000">
     <title>Ghost Hunters</title>
@@ -1790670,9 +1790543,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Spirits of Jersey</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231035100 +0000" stop="20261231044500 +0000">
     <title>Ghost Hunters</title>
@@ -1790684,9 +1790557,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Touched By Evil</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231044500 +0000" stop="20261231053700 +0000">
     <title>Ghost Hunters</title>
@@ -1790698,9 +1790571,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Haunted Reform School</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231053700 +0000" stop="20261231062900 +0000">
     <title>Ghost Hunters</title>
@@ -1790712,9 +1790585,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Ghosts in the Attic</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231062900 +0000" stop="20261231072100 +0000">
     <title>Ghost Hunters</title>
@@ -1790726,9 +1790599,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Inn of the Dead</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231072100 +0000" stop="20261231081300 +0000">
     <title>Ghost Hunters</title>
@@ -1790740,9 +1790613,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Spirits of the Night</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231081300 +0000" stop="20261231090500 +0000">
     <title>Ghost Hunters</title>
@@ -1790754,9 +1790627,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100505</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Norwich State</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231090500 +0000" stop="20261231095700 +0000">
     <title>Ghost Hunters</title>
@@ -1790768,9 +1790641,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Haunted Hotel</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231095700 +0000" stop="20261231104900 +0000">
     <title>Ghost Hunters</title>
@@ -1790782,9 +1790655,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100901</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>America's First Zoo</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231104900 +0000" stop="20261231114100 +0000">
     <title>Ghost Hunters</title>
@@ -1790796,9 +1790669,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100908</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Uninvited Guests</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231114100 +0000" stop="20261231123300 +0000">
     <title>Ghost Hunters</title>
@@ -1790810,9 +1790683,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>A Shot in the Dark</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231123300 +0000" stop="20261231132500 +0000">
     <title>Ghost Hunters</title>
@@ -1790824,9 +1790697,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100922</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Signals From the Past</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231132500 +0000" stop="20261231141700 +0000">
     <title>Ghost Hunters</title>
@@ -1790838,51 +1790711,37 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Lemp Mansion</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
     <category>Paranormal</category>
-    <category>Reality</category>
-    <category>Series</category>
   </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230211200 +0000" stop="20261230220400 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">646e186cf2a541001ba8a9cc</episode-num>
+  <programme channel="65cf8ace332fec00081e7ea2" start="20261231141700 +0000" stop="20261231150900 +0000">
+    <title>Ghost Hunters</title>
+    <episode-num system="onscreen">S06E17</episode-num>
+    <episode-num system="pluto">661ec969bf522d0013522dfb</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>A flooding river threatens Ken’s gold camp and after a screaming match one of his workers quits.  Karl hasn’t even started sluicing while Big Al goes after 'smart' gold, but his machines keep breaking down.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>On this episode of Ghost Hunters, TAPS is asked to investigate the abandoned Milton School in Alton, Ill. where some studentsare said to still be walking through the halls.</desc>
+    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>No Deaths, No Worries</sub-title>
-    <category>Competition Reality</category>
+    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
+    <sub-title>Grammar School Ghosts</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230220400 +0000" stop="20261230225600 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">646e1871f2a541001ba8ab15</episode-num>
+  <programme channel="65cf8ace332fec00081e7ea2" start="20261231150900 +0000" stop="20261231160100 +0000">
+    <title>Ghost Hunters</title>
+    <episode-num system="onscreen">S06E18</episode-num>
+    <episode-num system="pluto">661ec9f5bf522d001352cde1</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ken wonders if his gold camp is cursed while Karl copes with crew mistakes &amp; design flaws in the big machine his Dad built.  Bernie packs it in at McDame Creek and moves his whole operation - hoping his luck will change.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>On this episode of Ghost Hunters, TAPS travels to Ohio and to the Thurber house, the home of author James Thurber, whowrote The Night the Ghost Got In based off his paranormal experiences there.</desc>
+    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>The Curse of Moose Creek</sub-title>
-    <category>Competition Reality</category>
+    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
+    <sub-title>Time To Get Touched</sub-title>
     <category>Reality</category>
     <category>Series</category>
-  </programme>
-  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230225600 +0000" stop="20261230234800 +0000">
-    <title>Yukon Gold CA</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">646e1877f2a541001ba8abe5</episode-num>
-    <episode-num system="original-air-date">20221031000000 +0000</episode-num>
-    <desc>Ken blows up at a worker who disappears with a vital piece of equipment, and must decide if he’ll fire him.  Bernie finally hits pay dirt, but his joy tempered when his son is sick of the non-stop grind.</desc>
-    <icon src="https://images.pluto.tv/series/646e1168442733001abe58e3/tile_1790721771107.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20221031</date>
-    <series-id system="pluto">646e1168442733001abe58e3</series-id>
-    <sub-title>Gold Fever!</sub-title>
-    <category>Competition Reality</category>
-    <category>Reality</category>
-    <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261230234800 +0000" stop="20261231004000 +0000">
     <title>Yukon Gold CA</title>
@@ -1790894,9 +1790753,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Hard Days Night</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231004000 +0000" stop="20261231013200 +0000">
     <title>Yukon Gold CA</title>
@@ -1790908,9 +1790767,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Never Say Die</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231013200 +0000" stop="20261231022400 +0000">
     <title>Yukon Gold CA</title>
@@ -1790922,9 +1790781,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Run for the Narrows</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231022400 +0000" stop="20261231031600 +0000">
     <title>Yukon Gold CA</title>
@@ -1790936,9 +1790795,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Winter Gamble</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231031600 +0000" stop="20261231040800 +0000">
     <title>Yukon Gold CA</title>
@@ -1790950,9 +1790809,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>The Last Stand</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231040800 +0000" stop="20261231050000 +0000">
     <title>Yukon Gold CA</title>
@@ -1790964,9 +1790823,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">646e1168442733001abe58e3</series-id>
     <sub-title>Freeze Up</sub-title>
-    <category>Competition Reality</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Competition Reality</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231050000 +0000" stop="20261231055200 +0000">
     <title>Timber Kings CA</title>
@@ -1790978,9 +1790837,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Behind the 8 Ball</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231055200 +0000" stop="20261231064400 +0000">
     <title>Timber Kings CA</title>
@@ -1790992,9 +1790851,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Giddy Up</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231064400 +0000" stop="20261231073600 +0000">
     <title>Timber Kings CA</title>
@@ -1791006,9 +1790865,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Reach for the Sky</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231073600 +0000" stop="20261231082800 +0000">
     <title>Timber Kings CA</title>
@@ -1791020,9 +1790879,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>All Shook Up</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231082800 +0000" stop="20261231092000 +0000">
     <title>Timber Kings CA</title>
@@ -1791034,9 +1790893,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Homes, Sweet Homes</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231092000 +0000" stop="20261231101200 +0000">
     <title>Timber Kings CA</title>
@@ -1791048,9 +1790907,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Truck Overboard</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231101200 +0000" stop="20261231110400 +0000">
     <title>Timber Kings CA</title>
@@ -1791062,9 +1790921,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Gone Fishing</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231110400 +0000" stop="20261231115600 +0000">
     <title>Timber Kings CA</title>
@@ -1791076,9 +1790935,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Heir Apparent</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231115600 +0000" stop="20261231124800 +0000">
     <title>Timber Kings CA</title>
@@ -1791090,9 +1790949,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20221031</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Hard Hat &amp; Home</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231124800 +0000" stop="20261231134000 +0000">
     <title>Timber Kings CA</title>
@@ -1791104,9 +1790963,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Jolly Ole Island</sub-title>
-    <category>Family Viewing</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231134000 +0000" stop="20261231143200 +0000">
     <title>Timber Kings CA</title>
@@ -1791118,34 +1790977,37 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">6373efc0259abd0013f37442</series-id>
     <sub-title>Peter in a Pickle</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
     <category>Family Viewing</category>
-    <category>Reality</category>
-    <category>Series</category>
   </programme>
-  <programme channel="6408ae8f9b39550008caf94f" start="20261230212300 +0000" stop="20261230221700 +0000">
-    <title>American Pickers</title>
-    <live />
-    <episode-num system="original-air-date">20261230212300 +0000</episode-num>
-    <desc>A homeowner opens up his amazing collection of "mantiques;" a Smokey Mountain's property that looks perfect; the guys get a warm welcome from Joe, a lifetime picker whose staggering collection spans over 30 buildings.</desc>
-    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
-    <sub-title>Keep Out!</sub-title>
-    <category>Entertainment</category>
+  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231143200 +0000" stop="20261231152400 +0000">
+    <title>Timber Kings CA</title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="pluto">6373f6e249f2ed0013a5597c</episode-num>
+    <episode-num system="original-air-date">20221031000000 +0000</episode-num>
+    <desc>Joel builds an enormous house in the wilderness for a millionaire client he’s never met, Bryan Sr. promises to make log furniture and Beat must deliver, while Peter plays the role of a lifetime.</desc>
+    <icon src="https://images.pluto.tv/series/6373efc0259abd0013f37442/tile_1790721366515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20221031</date>
+    <series-id system="pluto">6373efc0259abd0013f37442</series-id>
+    <sub-title>Wilderness Retreat</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
-  <programme channel="6408ae8f9b39550008caf94f" start="20261230221700 +0000" stop="20261230231000 +0000">
-    <title>American Pickers</title>
-    <live />
-    <episode-num system="original-air-date">20261230221700 +0000</episode-num>
-    <desc>Childhood friends and antiques collectors, Mike Wolfe and Frank Fritz, travel the United States looking for rare artifacts and national treasures.</desc>
-    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
-    <category>Entertainment</category>
+  <programme channel="62fb9844db5a4a0007ebc2a3" start="20261231152400 +0000" stop="20261231161600 +0000">
+    <title>Timber Kings CA</title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="pluto">6373f567cf6a6300136be857</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Beat’s schedule is thrown by German customs and there’s only one way to catch up, Bryan Sr. takes Peter to the wilderness and they harvest 200-foot trees.</desc>
+    <icon src="https://images.pluto.tv/series/6373efc0259abd0013f37442/tile_1790721366515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6373efc0259abd0013f37442</series-id>
+    <sub-title>German Efficiency</sub-title>
     <category>Reality</category>
     <category>Series</category>
+    <category>Family Viewing</category>
   </programme>
   <programme channel="6408ae8f9b39550008caf94f" start="20261230231000 +0000" stop="20261231000300 +0000">
     <title>American Pickers</title>
@@ -1791354,40 +1791216,29 @@ Will your anchor hold in the coming storm?</desc>
     <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230211600 +0000" stop="20261230220800 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6408ae8f9b39550008caf94f" start="20261231141700 +0000" stop="20261231151000 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230211600 +0000</episode-num>
-    <desc>Named one of the seven engineering wonders of the modern age, the Chesapeake Bay Bridge and Tunnel connects Virginia proper with its easternmost landmass; stretching 17 miles across the historic bay, the structure includes highways and islands.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231141700 +0000</episode-num>
+    <desc>Circa 1920s "visible" gas pump designed to allow drivers to see the grade of fuel being pumped into their cars; Mike and Frank visit an opera house built in 1879 that has become home to vintage movie posters.</desc>
+    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>Chesapeake Bay Bridge &amp; Tunnel</sub-title>
-    <category>Documentary</category>
+    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
+    <sub-title>Invisible Pump</sub-title>
+    <category>Entertainment</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230220800 +0000" stop="20261230225900 +0000">
-    <title>Modern Marvels</title>
+  <programme channel="6408ae8f9b39550008caf94f" start="20261231151000 +0000" stop="20261231160300 +0000">
+    <title>American Pickers</title>
     <live />
-    <episode-num system="original-air-date">20261230220800 +0000</episode-num>
-    <desc>The minds of the off-kilter geniuses who thought up off-the-mark concepts; some tinkerers' musings were merely ahead of their time and deemed flops during the inventor's lifetime, but others were just plain bad.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261231151000 +0000</episode-num>
+    <desc>Childhood friends and antiques collectors, Mike Wolfe and Frank Fritz, travel the United States looking for rare artifacts and national treasures.</desc>
+    <icon src="https://images.pluto.tv/series/66a0bbc49322c00013c2b403/tile_1762470307809.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>Failed Inventions</sub-title>
-    <category>Documentary</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="6540ff2d770cf1000866b90a" start="20261230225900 +0000" stop="20261230235000 +0000">
-    <title>Modern Marvels</title>
-    <live />
-    <episode-num system="original-air-date">20261230225900 +0000</episode-num>
-    <desc>Thomas Edison's electric light is his best known invention, but the familiar light bulb is only the most obvious element of Edison's accomplishment; he also created from scratch a delivery system for his light.</desc>
-    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
-    <sub-title>The Edison Effect, The Electric Light</sub-title>
-    <category>Documentary</category>
+    <series-id system="pluto">66a0bbc49322c00013c2b403</series-id>
+    <category>Entertainment</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme>
   <programme channel="6540ff2d770cf1000866b90a" start="20261230235000 +0000" stop="20261231004200 +0000">
@@ -1791594,32 +1791445,28 @@ Will your anchor hold in the coming storm?</desc>
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="65cf8ace332fec00081e7ea2" start="20261230213400 +0000" stop="20261230222700 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S05E23</episode-num>
-    <episode-num system="pluto">661ecb714da6e30013db006c</episode-num>
-    <episode-num system="original-air-date">20091202000000 +0000</episode-num>
-    <desc>TAPS is called to the former home of one of the world's most famous authors in order to investigate a series of startling paranormal occurrences.</desc>
-    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20091202</date>
-    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
-    <sub-title>Mark Twain House</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="6540ff2d770cf1000866b90a" start="20261231142200 +0000" stop="20261231151600 +0000">
+    <title>Firefighting!</title>
+    <live />
+    <episode-num system="original-air-date">20261231142200 +0000</episode-num>
+    <desc>The work of arson detectives, from a suspicious fire in Houston to the motives behind recent church fires.</desc>
+    <icon src="https://images.pluto.tv/series/6933c8dd82c5f9296da1ca31/tile_1792783174626.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">6933c8dd82c5f9296da1ca31</series-id>
+    <sub-title>The Arson Detectives</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme channel="65cf8ace332fec00081e7ea2" start="20261230222700 +0000" stop="20261230232000 +0000">
-    <title>Ghost Hunters</title>
-    <episode-num system="onscreen">S05E24</episode-num>
-    <episode-num system="pluto">661ecb394da6e30013dacbaf</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>This week, TAPS takes a call from the American Legion in Pennsylvania where people are terrified by paranormals.</desc>
-    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
-    <sub-title>Unexplained Phenomena</sub-title>
-    <category>Paranormal</category>
-    <category>Reality</category>
+  <programme channel="6540ff2d770cf1000866b90a" start="20261231151600 +0000" stop="20261231160900 +0000">
+    <title>Modern Marvels</title>
+    <live />
+    <episode-num system="original-air-date">20261231151600 +0000</episode-num>
+    <desc>Advancements in rescue technology, including the Jaws of Life and a Searchcam system that locates buried victims.</desc>
+    <icon src="https://images.pluto.tv/series/65e1aeac5c25f6001340f69e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">65e1aeac5c25f6001340f69e</series-id>
+    <sub-title>Rescue Equipment</sub-title>
+    <category>Documentary</category>
     <category>Series</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261230232000 +0000" stop="20261231001300 +0000">
@@ -1791632,9 +1791479,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Hindenburg Crash Site</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231001300 +0000" stop="20261231010800 +0000">
     <title>Ghost Hunters</title>
@@ -1791646,9 +1791493,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Alcatraz</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231010800 +0000" stop="20261231020300 +0000">
     <title>Ghost Hunters</title>
@@ -1791660,9 +1791507,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100310</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Fort Ticonderoga</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231020300 +0000" stop="20261231025700 +0000">
     <title>Ghost Hunters</title>
@@ -1791674,9 +1791521,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Shamrock Spirits</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231025700 +0000" stop="20261231035100 +0000">
     <title>Ghost Hunters</title>
@@ -1791688,9 +1791535,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Spirits of Jersey</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231035100 +0000" stop="20261231044500 +0000">
     <title>Ghost Hunters</title>
@@ -1791702,9 +1791549,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Touched By Evil</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231044500 +0000" stop="20261231053700 +0000">
     <title>Ghost Hunters</title>
@@ -1791716,9 +1791563,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Haunted Reform School</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231053700 +0000" stop="20261231062900 +0000">
     <title>Ghost Hunters</title>
@@ -1791730,9 +1791577,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Ghosts in the Attic</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231062900 +0000" stop="20261231072100 +0000">
     <title>Ghost Hunters</title>
@@ -1791744,9 +1791591,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Inn of the Dead</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231072100 +0000" stop="20261231081300 +0000">
     <title>Ghost Hunters</title>
@@ -1791758,9 +1791605,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Spirits of the Night</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231081300 +0000" stop="20261231090500 +0000">
     <title>Ghost Hunters</title>
@@ -1791772,9 +1791619,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100505</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Norwich State</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231090500 +0000" stop="20261231095700 +0000">
     <title>Ghost Hunters</title>
@@ -1791786,9 +1791633,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Haunted Hotel</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231095700 +0000" stop="20261231104900 +0000">
     <title>Ghost Hunters</title>
@@ -1791800,9 +1791647,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100901</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>America's First Zoo</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231104900 +0000" stop="20261231114100 +0000">
     <title>Ghost Hunters</title>
@@ -1791814,9 +1791661,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100908</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Uninvited Guests</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231114100 +0000" stop="20261231123300 +0000">
     <title>Ghost Hunters</title>
@@ -1791828,9 +1791675,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>A Shot in the Dark</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231123300 +0000" stop="20261231132500 +0000">
     <title>Ghost Hunters</title>
@@ -1791842,9 +1791689,9 @@ Will your anchor hold in the coming storm?</desc>
     <date>20100922</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Signals From the Past</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <programme channel="65cf8ace332fec00081e7ea2" start="20261231132500 +0000" stop="20261231141700 +0000">
     <title>Ghost Hunters</title>
@@ -1791856,9 +1791703,37 @@ Will your anchor hold in the coming storm?</desc>
     <date>00010101</date>
     <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
     <sub-title>Lemp Mansion</sub-title>
-    <category>Paranormal</category>
     <category>Reality</category>
     <category>Series</category>
+    <category>Paranormal</category>
+  </programme>
+  <programme channel="65cf8ace332fec00081e7ea2" start="20261231141700 +0000" stop="20261231150900 +0000">
+    <title>Ghost Hunters</title>
+    <episode-num system="onscreen">S06E17</episode-num>
+    <episode-num system="pluto">661ec969bf522d0013522dfb</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>On this episode of Ghost Hunters, TAPS is asked to investigate the abandoned Milton School in Alton, Ill. where some studentsare said to still be walking through the halls.</desc>
+    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
+    <sub-title>Grammar School Ghosts</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
+    <category>Paranormal</category>
+  </programme>
+  <programme channel="65cf8ace332fec00081e7ea2" start="20261231150900 +0000" stop="20261231160100 +0000">
+    <title>Ghost Hunters</title>
+    <episode-num system="onscreen">S06E18</episode-num>
+    <episode-num system="pluto">661ec9f5bf522d001352cde1</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>On this episode of Ghost Hunters, TAPS travels to Ohio and to the Thurber house, the home of author James Thurber, whowrote The Night the Ghost Got In based off his paranormal experiences there.</desc>
+    <icon src="https://images.pluto.tv/series/661ec948bf522d0013521fe9/tile_1785864392952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">661ec948bf522d0013521fe9</series-id>
+    <sub-title>Time To Get Touched</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
+    <category>Paranormal</category>
   </programme>
   <channel id="Drama Hebat.my">
     <display-name>Drama Hebat.my</display-name>
